@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 About me<br><br>- 💻 Frontend Developer <br>- 📱App Developer<br> 💻 Still learning on backend Developer <br>-🔐 Authentication & System Security<br>- 🎨 Learning On Frontend Developer <br>- 🎯 Focused On React.js, Tailwind CSS And MonggoDB<br>- 📚 IT Student
+🚀 About me<br><br>- 💻 Frontend Developer <br>- 📱App Developer<br>- 💻 Still learning on backend Developer <br>-🔐 Authentication & System Security<br>- 🎨 Learning On Frontend Developer <br>- 🎯 Focused On React.js, Tailwind CSS And MonggoDB<br>- 📚 IT Student
 
 
 ## 🌐 Socials: [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dosramos2004@gmail.com) 
